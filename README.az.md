@@ -1,20 +1,21 @@
 # AZ-Eval
 
-[![tests](https://github.com/nihatgaribli/AZ-Eval/actions/workflows/tests.yml/badge.svg)](https://github.com/nihatgaribli/AZ-Eval/actions/workflows/tests.yml)
+[![tests](https://github.com/nihatgaribli/AZ-Eval-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/nihatgaribli/AZ-Eval-benchmark/actions/workflows/tests.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![Kod lisenziyası: MIT](https://img.shields.io/badge/kod%20lisenziyas%C4%B1-MIT-green.svg)](LICENSE)
 [![Data lisenziyası: CC BY 4.0](https://img.shields.io/badge/data%20lisenziyas%C4%B1-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
-Azərbaycan dili üçün açıq LLM qiymətləndirmə dəsti. İngiliscə sənədləşdirmə və tam nəticələr: [README.md](README.md).
+Azərbaycan dili üçün açıq LLM qiymətləndirmə dəsti. İngiliscə: [README.md](README.md), tam nəticələr: [docs/RESULTS_v2.0.1.md](docs/RESULTS_v2.0.1.md).
 
-**Status:** bütün boru xətti hazırdır və test olunub — yığım, əl yoxlaması,
-metriklər, model qaçışları, təhlil. Qalan iş datasetin əl ilə təsdiqidir.
+**Canlı reytinq:** [AZ-Eval Leaderboard](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard) (64 model, 957 sual, v2.1).
+
+Bu sənəd v2.0.1 buraxılışının (1006 sual) iş axınını izah edir.
 
 ## Quraşdırma
 
 ```bash
 pip install -r requirements.txt
-python -m pytest          # 517 test
+python -m pytest          # 855 test
 ```
 
 Model qaçışları üçün əlavə: `pip install torch transformers` (yalnız
@@ -246,7 +247,7 @@ az-eval/
 ├── src/analyze.py            # cədvəllər, xəta taksonomiyası  ✓
 ├── results/raw_outputs/      # xam model cavabları (MÜTLƏQ saxlanılır)
 ├── results/tables/
-└── tests/                    # 517 test
+└── tests/                    # 855 test
 ```
 
 ## Qeyd (Windows)
