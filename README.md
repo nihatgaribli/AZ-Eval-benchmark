@@ -16,15 +16,15 @@ with open, repeatable rules. [**See the live leaderboard →**](https://huggingf
 
 ## Main results
 
-64 models, 957 questions (v2.1), December 2026:
+63 ranked models, 926 questions (v2.2), December 2026:
 
-- **The best API models are nearly even.** Gemini 3 Flash gets 83.3% in Azerbaijani and 84.0% in English,
-  GPT-6 Sol 83.0% and 83.5%, and GPT-5.5 82.8% and 84.4%. All three differences are within statistical error.
-- **Small open models are far behind.** In 32 of the 36 open models run on a laptop, the gap is more than 20 points.
-  The best of them, Qwen3.5-4B-Base, gets 40.6% in Azerbaijani and 67.0% in English.
-- **Tuning on a neighbouring language can cost Azerbaijani.** Both Kazakh-tuned models lost more in Azerbaijani than
-  in English. Other pairs vary, and the comparison cannot say whether script, base model or training
-  data is the cause.
+- **The best API models are nearly even.** GPT-6 Sol gets 92.5% in Azerbaijani and 92.9% in English,
+  GPT-5.6 Sol 92.3% and 93.5%, and Gemini 3 Flash 91.6% and 93.0%.
+- **Small open models are far behind.** In 31 of the 35 ranked open models run on a laptop, the gap is more than 20 points.
+  The best of them, Qwen3.5-4B-Base, gets 45.6% in Azerbaijani and 72.2% in English.
+- **Tuning on a neighbouring language can cost Azerbaijani.** Qwen3.5-4B-Base-Kazakh scores 22 points lower than its
+  base model in Azerbaijani and 10 lower in English. The other Kazakh-tuned model changed by less than 1 point in both, and the
+  comparison cannot say whether script, base model or training data is the cause.
 - **A wrong score is not always a wrong fact.** Some models know the answer but write it in Cyrillic or in Turkish.
   A separate scoring mode shows how many Cyrillic answers would otherwise count as correct.
 
@@ -34,11 +34,11 @@ The test covers short answers only. It does not measure conversation, writing or
 
 Each item has an Azerbaijani and an English version with matching answers. No language model wrote, translated or
 answered any item: they come from Wikidata templates, from algorithms, or were written by hand, and each was checked by a human.
-For v2.1, the author revised the answer list, with AI tools helping to check answers and collect accepted short forms.
+For v2.1 and v2.2, the author revised the answer list, with AI tools helping to review answers and collect accepted forms.
 
 | Version | Questions | Where | Use it for |
 |---|---|---|---|
-| **v2.1** | 957 | [`az_eval_v2.1.jsonl`](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard/blob/main/az_eval_v2.1.jsonl) in the leaderboard Space | new evaluations; corrected answers, listed in [`changes_v2.1.md`](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard/blob/main/changes_v2.1.md) |
+| **v2.2** | 926 | [`az_eval_v2.2.jsonl`](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard/blob/main/az_eval_v2.2.jsonl) in the leaderboard Space | new evaluations; changes listed in [`changes_v2.1.md`](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard/blob/main/changes_v2.1.md) and [`changes_v2.2.md`](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard/blob/main/changes_v2.2.md) |
 | **v2.0.1** | 1,006 | [`data/az_eval_v0.jsonl`](data/az_eval_v0.jsonl), [Hugging Face](https://huggingface.co/datasets/nihatgaribli/az-eval), [Zenodo](https://doi.org/10.5281/zenodo.22695091) | reproducing the results in this repository |
 
 ## Quick start

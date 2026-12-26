@@ -7,7 +7,7 @@
 
 Azərbaycan dili üçün açıq LLM qiymətləndirmə dəsti. İngiliscə: [README.md](README.md), tam nəticələr: [docs/RESULTS_v2.0.1.md](docs/RESULTS_v2.0.1.md).
 
-**Canlı reytinq:** [AZ-Eval Leaderboard](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard) (64 model, 957 sual, v2.1).
+**Canlı reytinq:** [AZ-Eval Leaderboard](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard) (63 model, 926 sual, v2.2).
 
 Bu sənəd v2.0.1 buraxılışının (1006 sual) iş axınını izah edir.
 
