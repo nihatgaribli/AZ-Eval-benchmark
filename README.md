@@ -21,7 +21,7 @@ with open, repeatable rules. [**See the live leaderboard →**](https://huggingf
 - **The best API models are nearly even.** GPT-6 Sol gets 93.4% in Azerbaijani and 94.1% in English,
   GPT-5.6 Sol 93.0% and 94.5%, and Gemini 3 Flash 92.9% and 94.4%.
 - **Small open models are far behind.** In 31 of the 35 ranked open models run on a laptop, the gap is more than 20 points.
-  The best of them, Qwen3.5-4B-Base, gets 46.6% in Azerbaijani and 72.8% in English.
+  The best of them, Qwen3.5-4B-Base, gets 46.7% in Azerbaijani and 72.8% in English.
 - **Tuning on a neighbouring language can cost Azerbaijani.** Qwen3.5-4B-Base-Kazakh scores 23 points lower than its
   base model in Azerbaijani and 10 lower in English. The other Kazakh-tuned model changed by less than 1 point in both, and the
   comparison cannot say whether script, base model or training data is the cause.
